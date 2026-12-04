@@ -9,8 +9,13 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "bootstrap": "^5.3.9",
+    "jose": "^6.2.19",
     "next": "16.4.6",
+    "next-intl": "^4.16.2",
     "react": "19.3.0",
+    "react-bootstrap": "^2.10.10",
+    "react-bootstrap-icons": "^1.11.6",
     "react-dom": "19.3.0"
   },
   "devDependencies": {
