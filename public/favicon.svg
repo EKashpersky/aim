@@ -1,0 +1,10 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="355 304.5 1079 394" width="256" height="93" fill="#0d6efd">
+	<g id="AIM" fill="#0d6efd">
+		<g id="A">
+			<path id="First half of A" fill-rule="evenodd" class="s0" d="m371 682h99 5l26-51 33-74 64.5-128-42.5-108.5"/>
+			<path id="Second half of A" fill-rule="evenodd" class="s0" d="m534 557l-33 74h196l27 51h105l-187.49-361.5h-85.51l42.5 108.5 64.5 128"/>
+		</g>
+		<path id="I" fill-rule="evenodd" class="s0" d="m851 320.5v362h96v-362"/>
+		<path id="M" fill-rule="evenodd" class="s0" d="m998 682.5v-362h94.5l117 164.5 118-164.5h90.5v362h-95.5v-203.5l-114 158-113.5-158v203.5"/>
+	</g>
+</svg>
