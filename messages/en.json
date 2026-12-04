@@ -1,0 +1,58 @@
+{
+  "common": {
+    "loading": "Loading..."
+  },
+  "landing": {
+    "companyName": "AIM Tekno-loggies",
+    "map": {
+      "title": "Location"
+    },
+    "hero": {
+      "title": "AIM Tekno-loggies",
+      "description" : "Products, shipments and warranties without unnecessary complexity. For those who need inventory management, not another job.",
+      "actions": {
+        "login": "Login",
+        "myInventory": "My inventory",
+        "learnMore": "Learn more"
+      }
+    },
+    "about": {
+      "title": "About us",
+      "description": "AIM is a simple inventory management system for small and medium businesses. We keep it simple for simple tasks: only what you need to track products, shipments, and warranties."
+    },
+    "features": {
+      "title": "Features",
+      "card": {
+        "0": {
+          "title": "Orders and products together",
+          "description": "List of orders and product details in one place with a simple interface"
+        },
+        "1": {
+          "title": "Multiple currencies",
+          "description": "Amounts and prices in local and foreign currencies"
+        },
+        "2": {
+          "title": "Warranties under control",
+          "description": "Start and end date of warranty for each product"
+        }
+      }
+    },
+    "contacts": {
+      "title": "Contacts",
+      "companyName": "AIM Teknologia",
+      "location": "Dnipro, Ukraine"
+    },
+    "footer": {
+      "copyright": "AIM Tekno-loggies",
+      "rights": "No rights were found"
+    }
+  },
+  "authenticationForm": {
+    "title": "Login",
+    "submit": "Login",
+    "email": "Email address",
+    "emailPlaceholder": "name@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password"
+  }
+}
