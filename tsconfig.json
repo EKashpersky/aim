@@ -21,8 +21,11 @@
     "paths": {
       "@models/*":      ["./src/models/*"],
       "@lib/*":         ["./src/lib/*"],
+      "@i18n/*":        ["./src/i18n/*"],
+      "@db/*":          ["./src/db/*"],
       "@components/*":  ["./src/components/*"],
-      "@api/*":         ["./src/api/*"],
+      "@store/*":       ["./src/store/*"],
+      "@api/*":         ["./src/app/api/*"],
     }
   },
   "include": [
