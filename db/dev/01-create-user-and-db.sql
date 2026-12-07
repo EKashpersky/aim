@@ -1,0 +1,3 @@
+CREATE USER aim_user WITH PASSWORD 'aim_pwd';
+CREATE DATABASE aim_db OWNER aim_user;
+GRANT ALL PRIVILEGES ON DATABASE aim_db TO aim_user;

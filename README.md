@@ -16,6 +16,7 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+https://dbdiagram.io/d/aim-6b1475ffef7ee31928904c6f
 
 ## Deploy on Vercel
 
