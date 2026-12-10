@@ -21,5 +21,18 @@ export default getRequestConfig(async () => {
   return {
     locale,
     messages: (await import(`../../messages/${locale}.json`)).default,
+    formats: {
+      dateTime: {
+        receipt: {
+          day: '2-digit',
+          month: 'short',
+          year: 'numeric',
+        },
+      },
+      number: {
+        USD: { style: 'currency', currency: 'USD', currencyDisplay: 'narrowSymbol', minimumFractionDigits: 2, maximumFractionDigits: 2 },
+        UAH: { style: 'currency', currency: 'UAH', currencyDisplay: 'narrowSymbol', minimumFractionDigits: 2, maximumFractionDigits: 2 },
+      }
+    }
   };
 });

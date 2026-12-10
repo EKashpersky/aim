@@ -2,10 +2,10 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 // import './aim.theme.css';
 
 import { NextIntlClientProvider } from 'next-intl';
-import { getLocale, getMessages } from 'next-intl/server';
-import Script from 'next/script';
+import { getLocale, getMessages, getTranslations } from 'next-intl/server';
 import { Suspense } from 'react';
 
+import ThemeSync from '@components/theme-sync';
 import { routing } from '@i18n/routing';
 
 
@@ -17,23 +17,18 @@ export function generateStaticParams() {
 export default async function RootLayout({ children }: LayoutProps<"/[locale]">) {
   const locale = await getLocale();
   const messages = await getMessages();
+  const t = await getTranslations('common');
 
   return (
-    <html lang={locale} className="color-scheme-auto" suppressHydrationWarning>
+    <html lang={locale} className="color-scheme-auto" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.svg" />
-
-        <Script id="bs-theme" strategy="beforeInteractive">
-          {`document.documentElement.setAttribute(
-            "data-bs-theme",
-            matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"
-          );`}
-        </Script>
       </head>
 
-      <body className="bg-body-tertiary">
+      <body className="bg-secondary-subtle">
+        <ThemeSync />
         <NextIntlClientProvider messages={messages}>
-          <Suspense fallback={<div>Loading...</div>}>
+          <Suspense fallback={<div>{t('loading')}</div>}>
             {children}
           </Suspense>
         </NextIntlClientProvider>

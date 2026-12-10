@@ -28,7 +28,7 @@ export default function LandingNav({ isAuthenticated }: LandingProps) {
         className="navbar-toggler"
         aria-controls="navbarSupportedContent"
         aria-expanded={open}
-        aria-label="Toggle navigation"
+        aria-label={tl('menu')}
         onClick={() => setOpen((value) => !value)}
       >
         <span className="navbar-toggler-icon" />

@@ -1,0 +1,111 @@
+/*==============================================================================
+ * AIM Bootstrap Theme
+ *==============================================================================
+**/
+
+:root {
+  --bs-primary: #8A4950;
+  --bs-primary-rgb: 138, 73, 80;
+  --bs-primary-bg-subtle: #f5f0f1;
+  --bs-primary-border-subtle: #dbc8ca;
+  --bs-primary-text-emphasis: #4b282c;
+
+  --bs-secondary: #849BB5;
+  --bs-secondary-rgb: 132, 155, 181;
+  --bs-secondary-bg-subtle: #f5f7f9;
+  --bs-secondary-border-subtle: #dae1e8;
+  --bs-secondary-text-emphasis: #485563;
+
+  --bs-success: #198754;
+  --bs-success-rgb: 25, 135, 84;
+  --bs-success-bg-subtle: #d1e7dd;
+  --bs-success-border-subtle: #a3cfbb;
+  --bs-success-text-emphasis: #0a3622;
+
+  --bs-info: #0dcaf0;
+  --bs-info-rgb: 13, 202, 240;
+  --bs-info-bg-subtle: #cff4fc;
+  --bs-info-border-subtle: #9eeaf9;
+  --bs-info-text-emphasis: #055160;
+
+  --bs-warning: #ffc107;
+  --bs-warning-rgb: 255, 193, 7;
+  --bs-warning-bg-subtle: #fff3cd;
+  --bs-warning-border-subtle: #ffe69c;
+  --bs-warning-text-emphasis: #664d03;
+
+  --bs-danger: #dc3545;
+  --bs-danger-rgb: 220, 53, 69;
+  --bs-danger-bg-subtle: #f8d7da;
+  --bs-danger-border-subtle: #f1aeb5;
+  --bs-danger-text-emphasis: #58151c;
+
+  --bs-light: #fcfbfa;
+  --bs-light-rgb: 252, 251, 250;
+  --bs-dark: #232A32;
+  --bs-dark-rgb: 35, 42, 50;
+
+  --bs-body-bg: #EBE9DF;
+  --bs-body-color: #232A32;
+  --bs-body-color-rgb: 35, 42, 50;
+  --bs-body-secondary-color: #5a5f65;
+  --bs-body-secondary-bg: #f5f4ef;
+
+  --bs-emphasis-color: #13171b;
+  --bs-secondary-color: #5a5f65;
+  --bs-secondary-bg: #f9f8f5;
+  --bs-tertiary-color: #919498;
+  --bs-tertiary-bg: #f0eee7;
+
+  --bs-link-color: #8A4950;
+  --bs-link-color-rgb: 138, 73, 80;
+  --bs-link-hover-color: #753e44;
+  --bs-link-hover-color-rgb: 117, 62, 68;
+
+  --bs-border-color: #d1c1b6;
+  --bs-border-color-translucent: rgba(35, 42, 50, 0.15);
+}
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #8A4950;
+  --bs-btn-border-color: #8A4950;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #753e44;
+  --bs-btn-hover-border-color: #753e44;
+  --bs-btn-focus-shadow-rgb: 138, 73, 80;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #603338;
+  --bs-btn-active-border-color: #603338;
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: #c4a4a7;
+  --bs-btn-disabled-border-color: #c4a4a7;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #8A4950;
+  --bs-btn-border-color: #8A4950;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #8A4950;
+  --bs-btn-hover-border-color: #8A4950;
+  --bs-btn-focus-shadow-rgb: 138, 73, 80;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #753e44;
+  --bs-btn-active-border-color: #753e44;
+  --bs-btn-disabled-color: #c4a4a7;
+  --bs-btn-disabled-border-color: #c4a4a7;
+}
+
+.btn-secondary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #849BB5;
+  --bs-btn-border-color: #849BB5;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #708399;
+  --bs-btn-hover-border-color: #708399;
+  --bs-btn-active-bg: #5c6c7e;
+  --bs-btn-active-border-color: #5c6c7e;
+}
+.navbar-brand {
+  color: #8A4950 !important;
+  font-weight: 700;
+}

@@ -4,6 +4,7 @@
   },
   "landing": {
     "companyName": "AIM Tekno-loggies",
+    "menu": "Toggle navigation",
     "map": {
       "title": "Location"
     },
@@ -45,6 +46,53 @@
     "footer": {
       "copyright": "AIM Tekno-loggies",
       "rights": "No rights were found"
+    }
+  },
+  "notFound": {
+    "title": "Page not found"
+  },
+  "authenticationPage": {
+    "home": "Go to home page"
+  },
+  "dashboard": {
+    "brand": "Orders & Products",
+    "sessions": "{count, plural, one {# session} other {# sessions}}",
+    "logout": "Log out",
+    "menu": "Menu",
+    "receipts": "Receipts",
+    "products": "Products",
+    "settings": "Settings",
+    "preferredCurrency": "Preferred currency",
+    "language": "Language",
+    "languageEn": "English",
+    "languageUk": "Ukrainian",
+    "save": "Save",
+    "saved": "Saved",
+    "newReceipt": "New receipt",
+    "addProduct": "Add product",
+    "photoDescription": "Description",
+    "free": "Free",
+    "serial": "SN",
+    "productsLabel": "Products",
+    "name": "Name",
+    "type": "Type",
+    "allTypes": "All types",
+    "warranty": "Warranty",
+    "price": "Price",
+    "receipt": "Receipt",
+    "empty": "No products",
+    "warrantyFrom": "from {date}",
+    "warrantyTo": "to {date}",
+    "years": "{count, plural, one {# year} other {# years}}",
+    "deleteProduct": "Delete product",
+    "deleteReceipt": "Delete receipt",
+    "deleteConfirm": "Delete “{title}”?",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "types": {
+      "accessories": "Accessories",
+      "appliances": "Appliances",
+      "electronics": "Electronics"
     }
   },
   "authenticationForm": {

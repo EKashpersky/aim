@@ -4,6 +4,7 @@
   },
   "landing": {
     "companyName": "AIM Tekno-loggies",
+    "menu": "Відкрити меню",
     "map": {
       "title": "Розташування"
     },
@@ -45,6 +46,53 @@
     "footer": {
       "copyright": "AIM Tekno-loggies",
       "rights": "Жодних прав не знайдено"
+    }
+  },
+  "notFound": {
+    "title": "Сторінку не знайдено"
+  },
+  "authenticationPage": {
+    "home": "На головну"
+  },
+  "dashboard": {
+    "brand": "Замовлення і продукти",
+    "sessions": "{count, plural, one {# сесія} few {# сесії} many {# сесій} other {# сесій}}",
+    "logout": "Вийти",
+    "menu": "Меню",
+    "receipts": "Приходи",
+    "products": "Продукти",
+    "settings": "Налаштування",
+    "preferredCurrency": "Бажана валюта",
+    "language": "Мова",
+    "languageEn": "English",
+    "languageUk": "Українська",
+    "save": "Зберегти",
+    "saved": "Збережено",
+    "newReceipt": "Новий прихід",
+    "addProduct": "Додати продукт",
+    "photoDescription": "Опис",
+    "free": "Вільний",
+    "serial": "SN",
+    "productsLabel": "Продуктів",
+    "name": "Назва",
+    "type": "Тип",
+    "allTypes": "Усі типи",
+    "warranty": "Гарантія",
+    "price": "Ціна",
+    "receipt": "Прихід",
+    "empty": "Немає товарів",
+    "warrantyFrom": "з {date}",
+    "warrantyTo": "до {date}",
+    "years": "{count, plural, one {# рік} few {# роки} many {# років} other {# років}}",
+    "deleteProduct": "Видалити продукт",
+    "deleteReceipt": "Видалити прихід",
+    "deleteConfirm": "Видалити «{title}»?",
+    "cancel": "Скасувати",
+    "delete": "Видалити",
+    "types": {
+      "accessories": "Аксесуари",
+      "appliances": "Побутова техніка",
+      "electronics": "Електроніка"
     }
   },
   "authenticationForm": {
