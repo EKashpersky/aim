@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
+  output: 'standalone',
 };
 
 const withNextIntl = createNextIntlPlugin();
