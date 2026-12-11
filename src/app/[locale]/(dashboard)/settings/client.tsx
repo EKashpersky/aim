@@ -29,6 +29,8 @@ export default function SettingsClient() {
   const [currencies, setCurrencies] = useState<Currency[]>([]);
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
+  const [seeding, setSeeding] = useState(false);
+  const [seedState, setSeedState] = useState<'idle' | 'done' | 'failed'>('idle');
 
   useEffect(() => {
     fetch('/api/settings')
@@ -56,6 +58,17 @@ export default function SettingsClient() {
         }
       })
       .finally(() => setSaving(false));
+  };
+
+  const seed = () => {
+    setSeeding(true);
+    setSeedState('idle');
+    fetch('/api/seed', { method: 'POST' })
+      .then((response) => {
+        setSeedState(response.ok ? 'done' : 'failed');
+      })
+      .catch(() => setSeedState('failed'))
+      .finally(() => setSeeding(false));
   };
 
   return (
@@ -105,6 +118,16 @@ export default function SettingsClient() {
             {t('save')}
           </button>
           {saved ? <span className="text-muted">{t('saved')}</span> : null}
+        </div>
+      </div>
+
+      <div className="row mt-4">
+        <div className="col-12 col-md-7 d-flex gap-3 align-items-center">
+          <button type="button" className="btn btn-outline-secondary" onClick={seed} disabled={seeding}>
+            {t('seed')}
+          </button>
+          {seedState === 'done' ? <span className="text-muted">{t('seedDone')}</span> : null}
+          {seedState === 'failed' ? <span className="text-danger">{t('seedFailed')}</span> : null}
         </div>
       </div>
     </main>
