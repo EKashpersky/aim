@@ -70,15 +70,14 @@ export async function seedBase() {
   await seedReceipts();
 }
 
-const isDirectRun = process.argv[1]?.includes('seed-base');
+const isDirectRun = typeof process !== 'undefined'
+  && process.argv[1]?.includes('seed-base');
 
 if (isDirectRun) {
   seedBase()
+    .then(() => process.exit(0))
     .catch((err) => {
       console.error(err);
       process.exit(1);
-    })
-    .finally(() => {
-      process.exit(0);
     });
 }

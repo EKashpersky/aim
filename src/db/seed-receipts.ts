@@ -1,6 +1,10 @@
+import { eq } from 'drizzle-orm';
+
 import { ProductInput } from '@models/product';
 
+import { db } from './index';
 import { createReceiptWithProducts } from './queries/receipts';
+import { products } from './schema';
 
 
 const productBtc = {
@@ -82,6 +86,15 @@ function expandProducts(template: ProductInput, count: number): ProductInput[] {
 
 export async function seedReceipts() {
   const amount = 10;
+  const [existing] = await db
+    .select({ id: products.id })
+    .from(products)
+    .where(eq(products.serialNumber, productBtc.serialNumber))
+    .limit(1);
+
+  if (existing) {
+    return;
+  }
 
   await createReceiptWithProducts({
     businessId: 1,
