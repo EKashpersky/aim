@@ -46,21 +46,21 @@ ENV HOSTNAME=0.0.0.0
 
 WORKDIR /usr/src/app
 
-# Entrypoint + файли для drizzle / seed
+# Entrypoint + drizzle / seed config
 COPY entrypoint.sh ./entrypoint.sh
 COPY drizzle ./drizzle
 COPY package.json drizzle.config.ts tsconfig.json ./
 RUN chmod +x entrypoint.sh
 
-# Standalone-сервер (створює server.js у корені)
+# Standalone server (server.js at repo root)
 COPY --from=build /usr/src/app/public ./public
 COPY --from=build /usr/src/app/.next/standalone ./
 COPY --from=build /usr/src/app/.next/static ./.next/static
 
-# seed-base.ts і залежності для першого старту контейнера
+# Source needed for first-boot seed-base.ts
 COPY --from=build /usr/src/app/src ./src
 
-# drizzle-kit / tsx потрібні в entrypoint — копіюємо node_modules з build
+# drizzle-kit / tsx for entrypoint
 COPY --from=build /usr/src/app/node_modules ./node_modules
 
 RUN chown -R node:node /usr/src/app

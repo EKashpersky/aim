@@ -14,7 +14,7 @@ fi
 MARKER_FILE="/usr/src/app/data/.drizzle-migrated"
 mkdir -p /usr/src/app/data
 if [ ! -f "$MARKER_FILE" ]; then
-  # напряму через bin — без pnpm approve-builds / verifyDepsBeforeRun
+  # Call bins directly to avoid pnpm approve-builds / verifyDepsBeforeRun
   ./node_modules/.bin/drizzle-kit migrate
   if ./node_modules/.bin/tsx src/db/seed-base.ts; then
     echo "Seed completed"

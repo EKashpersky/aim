@@ -1,8 +1,6 @@
 #!/bin/sh
 set -e
 
-# Офіційний образ уже створює $POSTGRES_USER / $POSTGRES_DB з env.
-# Скрипт ідемпотентний: не падає, якщо користувач або БД уже є.
 psql -v ON_ERROR_STOP=1 --username "$POSTGRES_USER" --dbname "postgres" <<-EOSQL
   DO \$\$
   BEGIN
