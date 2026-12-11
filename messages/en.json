@@ -55,7 +55,7 @@
     "home": "Go to home page"
   },
   "dashboard": {
-    "brand": "Orders & Products",
+    "brand": "Here could be your brand name",
     "sessions": "{count, plural, one {# session} other {# sessions}}",
     "logout": "Log out",
     "menu": "Menu",
