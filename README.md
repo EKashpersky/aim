@@ -1,25 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# a-crm
 
-## Getting Started
+Невеликий CRM для обліку приходів і товарів: приходи з позиціями, каталог продуктів з фото, налаштування мови/валюти. Next.js (App Router), PostgreSQL, Drizzle, Bootstrap, next-intl (`en` / `uk`).
 
-First, run the development server:
+Схема БД: [dbdiagram](https://dbdiagram.io/d/aim-6b1475ffef7ee31928904c6f)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Вимоги
+
+- Node.js 20+, [pnpm](https://pnpm.io)
+- PostgreSQL (локально або через Docker)
+- Файл `.env.local` у корені (див. приклад нижче)
+
+```env
+JWT_SECRET=your_jwt_secret_key
+DATABASE_URL=postgresql://aim_user:aim_pwd@localhost:5432/aim_db
+
+POSTGRES_USER=aim_user
+POSTGRES_PASSWORD=aim_pwd
+POSTGRES_DB=aim_db
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Для Docker-сервісу застосунку в `DATABASE_URL` хост має бути `postgres`, не `localhost`.
 
-https://dbdiagram.io/d/aim-6b1475ffef7ee31928904c6f
+## Запуск через Docker
 
-## Deploy on Vercel
+Піднімає Postgres і застосунок. При першому старті entrypoint робить міграції і `seed-base`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+docker compose up --build
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Користувач і БД створюються з `POSTGRES_*` у `.env.local`. Міграції і seed — у entrypoint при першому старті.
+
+Відкрити [http://localhost:3000](http://localhost:3000).
+
+## Локальна розробка
+
+1. Підняти Postgres (наприклад лише БД з compose):
+
+```bash
+docker compose up postgres -d
+```
+
+2. У `.env.local` використати `localhost` у `DATABASE_URL`.
+
+3. Встановити залежності, міграції, seed, dev-сервер:
+
+```bash
+pnpm install
+pnpm exec drizzle-kit migrate
+pnpm tsx src/db/seed-base.ts
+pnpm run dev
+```
+
+Додаток: [http://localhost:3000](http://localhost:3000).
+
+Повторний seed з тими самими серійними номерами впаде — це очікувано. З UI seed також доступний у налаштуваннях.
+
+## Скрипти
+
+| Команда | Що робить |
+| --- | --- |
+| `pnpm run dev` | Dev-сервер (`tsx server.ts`, порт 3000) |
+| `pnpm run build` | Production-збірка |
+| `pnpm run start` | Production через той самий custom server |
