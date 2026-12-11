@@ -17,7 +17,7 @@ export default async function login(
 
   (await cookies()).set('token', token, {
     httpOnly: true,
-    secure: process.env.NODE_ENV === 'production',
+    secure: process.env.NODE_ENV === 'production' && process.env.FORCE_UNSAFE_COOKIE !== 'true',
     path: '/',
     sameSite: 'lax'
   });
