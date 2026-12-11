@@ -32,9 +32,11 @@ export function ProductPhotoThumb({ photos, title }: { photos: string[]; title: 
 export default function ProductPhotos({ photos, title, description, children }: ProductPhotosProps) {
   const t = useTranslations('dashboard');
   const [open, setOpen] = useState(false);
+  const [index, setIndex] = useState(0);
 
   const openPhotos = () => {
     if (!photos.length) return;
+    setIndex(0);
     setOpen(true);
   };
 
@@ -72,16 +74,11 @@ export default function ProductPhotos({ photos, title, description, children }: 
                       filter: invert(1);
                     }
                   `}</style>
-                  <div
-                    className="carousel slide product-photos-carousel bg-body-tertiary rounded"
-                    data-bs-ride="false"
-                    data-bs-interval="false"
-                    data-bs-wrap="false"
-                  >
+                  <div className="carousel slide product-photos-carousel bg-body-tertiary rounded">
                     <div className="carousel-inner">
                       {photos.map((photo, photoIndex) => (
                         <div
-                          className={`carousel-item ${photoIndex === 0 ? 'active' : ''}`}
+                          className={`carousel-item ${photoIndex === index ? 'active' : ''}`}
                           key={`${photo}-${photoIndex}`}
                         >
                           <img
@@ -98,14 +95,16 @@ export default function ProductPhotos({ photos, title, description, children }: 
                         <button
                           type="button"
                           className="carousel-control-prev"
-                          data-bs-slide="prev"
+                          onClick={() => setIndex((current) => Math.max(0, current - 1))}
+                          disabled={index === 0}
                         >
                           <span className="carousel-control-prev-icon" aria-hidden="true" />
                         </button>
                         <button
                           type="button"
                           className="carousel-control-next"
-                          data-bs-slide="next"
+                          onClick={() => setIndex((current) => Math.min(photos.length - 1, current + 1))}
+                          disabled={index === photos.length - 1}
                         >
                           <span className="carousel-control-next-icon" aria-hidden="true" />
                         </button>
